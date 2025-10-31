@@ -1,0 +1,52 @@
+# ciao
+
+
+Zoom workspace reservation - POC
+
+#  {#section .TOC-Heading}
+
+# Contents {#contents .TOC-Heading}
+
+[1. POC setup [1](#_Toc211945670)](#_Toc211945670)
+
+[1.1. Introduction [1](#_Toc212723703)](#_Toc212723703)
+
+[1.2. Workspace reservation [1](#_Toc211945671)](#_Toc211945671)
+
+[1.2.1. Main Interface [1](#_Toc211955694)](#_Toc211955694)
+
+[1.2.2. Interoperability with outlook
+[2](#_Toc212723706)](#_Toc212723706)
+
+[1.2.3. Workspace types [3](#_Toc211945672)](#_Toc211945672)
+
+[1.2.4. Reservation permission and overlapping
+[4](#_Toc211945673)](#_Toc211945673)
+
+[1.3. Vico (zoom-room) setup and reservation
+[5](#_Toc212723709)](#_Toc212723709)
+
+[1.4. Workspaces reservation -- consideration aspects
+[6](#_Toc211955697)](#_Toc211955697)
+
+[2. Zoom interfaces -- access how-to
+[9](#_Toc211945791)](#_Toc211945791)
+
+[2.1. Zoom web App [9](#_Toc211945792)](#_Toc211945792)
+
+[2.2. Zoom client desktop [11](#_Toc211945793)](#_Toc211945793)
+
+1.  []{#_Toc211945670 .anchor}POC setup
+
+    1.  []{#_Toc212723703 .anchor}Introduction
+
+The Zoom workspace reservation solution appears quite essential in
+features that offers. Though some of our EPO user and admin cases sound
+in need to be tailored accordingly
+
+We try to introduce as "*USABILITY drawback"* the aspects of the
+solution that appear as not so "user-friendly".
+
+Or there is missing information regarding the configuration of Zoom and
+the workspace reservation process and concept to reach seamless and
+integrates user experience.
